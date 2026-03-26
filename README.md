@@ -1,0 +1,1 @@
+# Redu-o_Custos_em_Farm-cias_com_AWS
